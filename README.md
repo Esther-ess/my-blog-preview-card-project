@@ -31,8 +31,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: https://github.com/The-Queen-Builds/my-blog-preview-card-project
+- Live Site URL: https://the-queen-builds.github.io/my-blog-preview-card-project/
 
 ## My process
 
@@ -76,5 +76,5 @@ I created a directory for my frontend projects in Deepseek AI already and tailor
 ## Author
 
 - Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
+- Frontend Mentor - [@The-Queen-Builds](https://www.frontendmentor.io/profile/The-Queen-Builds)
+- Twitter - [@EbimoboereLaye](https://www.twitter.com/EbimoboereLaye)
